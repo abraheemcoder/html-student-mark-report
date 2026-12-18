@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Mark Report</title>
+    <style>
+      h1 {
+        text-align: center;
+      }
+
+      table,
+      th,
+      td {
+        border: 2px solid black;
+        border-collapse: collapse;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Table title -->
+    <h1>Student Mark Report</h1>
+    <center>
+      <table>
+        <!-- Table header -->
+        <thead>
+          <tr>
+            <th>Student Name</th>
+            <th>Subject</th>
+            <th>Secure Marks</th>
+            <th>Total Marks</th>
+            <th>Percentage</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+
+        <!-- Table body -->
+        <tbody>
+          <tr>
+            <td rowspan="7">Abdul Raheem</td>
+            <td>English</td>
+            <td>85</td>
+            <td rowspan="7">614</td>
+            <td rowspan="7">87.7%</td>
+            <td rowspan="7">A+</td>
+          </tr>
+          <tr>
+            <td>Urdu</td>
+            <td>83</td>
+          </tr>
+          <tr>
+            <td>Math</td>
+            <td>100</td>
+          </tr>
+          <tr>
+            <td>Islamiat</td>
+            <td>82</td>
+          </tr>
+          <tr>
+            <td>Chemistry</td>
+            <td>88</td>
+          </tr>
+          <tr>
+            <td>Physics</td>
+            <td>90</td>
+          </tr>
+          <tr>
+            <td>Biology</td>
+            <td>86</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th>School Name</th>
+            <td colspan="5">Aziz-e-Millat High School</td>
+          </tr>
+        </tfoot>
+      </table>
+    </center>
+  </body>
+</html>
